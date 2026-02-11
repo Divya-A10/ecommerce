@@ -1,0 +1,5 @@
+{
+  "exec": "node /Users/divyaavanigadda/Desktop/ecommerce/backend/server.js",
+  "watch": ["."],
+  "ext": "js,json"
+}
